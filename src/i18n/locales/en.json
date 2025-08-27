@@ -1,0 +1,140 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "refresh": "Refresh",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "reset": "Reset"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "users": "Users",
+    "settings": "Settings",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog",
+    "docs": "Documentation"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "theme": "Theme"
+  },
+  "language": {
+    "english": "English",
+    "japanese": "Japanese",
+    "language": "Language"
+  },
+  "home": {
+    "title": "Welcome to Hikari",
+    "subtitle": "A modern React application showcasing the latest web technologies with performance, accessibility, and developer experience in mind.",
+    "getStarted": "Get Started",
+    "documentation": "Documentation",
+    "featuresTitle": "Built with Modern Technologies",
+    "featuresSubtitle": "This project demonstrates best practices and cutting-edge features from the React ecosystem.",
+    "readyTitle": "Ready to explore?",
+    "readySubtitle": "Check out the different pages to see lazy loading, caching, and routing in action."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your application metrics and recent activity",
+    "refreshData": "Refresh Data",
+    "totalUsers": "Total Users",
+    "products": "Products",
+    "orders": "Orders",
+    "revenue": "Revenue",
+    "recentActivity": "Recent Activity",
+    "recentActivitySubtitle": "Latest updates from your application",
+    "fromLastMonth": "from last month"
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Browse our collection of products with advanced filtering",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "addToCart": "Add to Cart",
+    "unavailable": "Unavailable",
+    "noProducts": "No products found in this category.",
+    "all": "All"
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Manage user accounts and permissions",
+    "active": "Active",
+    "inactive": "Inactive",
+    "viewProfile": "View Profile",
+    "joined": "Joined",
+    "role": "Role",
+    "admin": "Admin",
+    "user": "User",
+    "moderator": "Moderator",
+    "noUsers": "No users found with this role."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your application preferences and configuration",
+    "appearance": "Appearance",
+    "appearanceDescription": "Customize how the application looks and feels",
+    "notifications": "Notifications",
+    "notificationsDescription": "Configure how you receive notifications",
+    "privacy": "Privacy",
+    "privacyDescription": "Control your privacy and data sharing preferences",
+    "performance": "Performance",
+    "performanceDescription": "Optimize application performance and loading behavior",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "saveSettings": "Save Settings",
+    "settingsSaved": "Settings Saved!"
+  },
+  "about": {
+    "title": "About Hikari",
+    "subtitle": "A modern React application showcasing the latest web technologies and best practices for building performant, accessible, and maintainable user interfaces.",
+    "projectOverview": "Project Overview",
+    "technologiesUsed": "Technologies Used",
+    "featuresTitle": "Features Demonstrated",
+    "performance": "Performance",
+    "userExperience": "User Experience",
+    "developerExperience": "Developer Experience",
+    "architecture": "Architecture"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "subtitle": "The page you're looking for doesn't exist or has been moved.",
+    "description": "Don't worry, you can navigate back to safety using the button below.",
+    "goHome": "Go Home"
+  },
+  "editor": {
+    "sql": "SQL Editor",
+    "css": "CSS Editor",
+    "run": "Run",
+    "format": "Format",
+    "clear": "Clear",
+    "copy": "Copy",
+    "paste": "Paste",
+    "undo": "Undo",
+    "redo": "Redo"
+  },
+  "charts": {
+    "title": "Charts",
+    "subtitle": "Data visualization with interactive charts",
+    "salesOverview": "Sales Overview",
+    "userGrowth": "User Growth",
+    "productCategories": "Product Categories",
+    "revenueByMonth": "Revenue by Month"
+  }
+}
